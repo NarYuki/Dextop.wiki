@@ -1,6 +1,6 @@
 # Dextop Wiki
 
-Dextop creates a controllable virtual desktop display on Android using Shizuku and Android system services.
+Dextop creates a controllable virtual desktop display on Android using Stellar or Shizuku and Android system services.
 
 ## User documentation
 
@@ -11,7 +11,6 @@ Dextop creates a controllable virtual desktop display on Android using Shizuku a
 - [Diagnostics and recovery](Diagnostics-and-Recovery)
 - [Restore Android with ADB](ADB-System-Recovery)
 - [Compatibility](Compatibility)
-- [Device compatibility](Device-Compatibility)
 
 ## Contributor documentation
 
