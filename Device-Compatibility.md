@@ -38,6 +38,62 @@ Samsung DeX is mostly supported and is currently the most complete environment. 
 | Dextop session startup | ✅ Confirmed | Dextop operates on the firmware listed above. |
 | Individual optional features | Not separately recorded | Add separate results when each feature is retested on this build. |
 
+<!-- DEXTOP-REPORT-CONSOLE:SAMSUNG:BEGIN -->
+<details>
+<summary><strong>Galaxy Z Fold7 — SM-F966Q</strong> / q7q / F966QOPU1BZF1 — ✅ Confirmed working</summary>
+
+> **Report source:** This compatibility status is based on a device report submitted by a community member and reviewed before publication.
+
+## Device and software
+
+| Item | Reported value |
+| --- | --- |
+| Manufacturer | Samsung |
+| Brand | Samsung |
+| Marketing name | Galaxy Z Fold7 |
+| Model | `SM-F966Q` |
+| Device codename | `q7q` |
+| Product | `q7qjpnw` |
+| Android | Android 16 (API 36) |
+| Firmware / incremental build | `F966QOPU1BZF1` |
+| Build ID | `BP4A.251205.006` |
+| Build fingerprint | `samsung/q7qjpnw/q7q:16/BP4A.251205.006/F966QOPU1BZF1_SJP1BZF1:user/release-keys` |
+| Security patch | `2026-06-05` |
+| Display build | `BP4A.251205.006.F966QOPU1BZF1` |
+| Dextop version | `1.1.1+6` |
+| Last verified | 2026-08-13 |
+| Overall status | ✅ Confirmed working |
+
+## Feature verification
+
+| Feature | Result |
+| --- | --- |
+| Overall status | ✅ Working |
+| App startup and device detection | ✅ Working |
+| Dextop session startup | ✅ Working |
+| VirtualDisplay mirroring | ✅ Working |
+| WindowManager mirroring | ✅ Working |
+| SurfaceControl mirroring | ✅ Working |
+| Landscape mode | ✅ Working |
+| Portrait mode | ✅ Working |
+| Secure display | ✅ Working |
+| App launcher and freeform windows | ⬜ Not tested |
+| Workspace save and restore | ⬜ Not tested |
+| Cursor and touchpad input | ✅ Working |
+| Direct touch input | ✅ Working |
+| Multi-touch scrolling and pinch-to-zoom | ⬜ Not tested |
+| Three-finger overlay gesture | ✅ Working |
+| Physical mouse | ⬜ Not tested |
+| Physical keyboard | ⬜ Not tested |
+| Physical mouse and keyboard display routing | ⬜ Not tested |
+| Automatic foldable-device resolution | ✅ Working |
+| Performance overlay | ✅ Working |
+| Session shutdown and Android state restoration | ✅ Working |
+
+
+</details>
+<!-- DEXTOP-REPORT-CONSOLE:SAMSUNG:END -->
+
 </details>
 </details>
 
@@ -46,37 +102,18 @@ Samsung DeX is mostly supported and is currently the most complete environment. 
 
 Pixel support is limited and incomplete. No exact Pixel model and firmware combination has been confirmed yet.
 
-</details>
-
-<details>
-<summary><strong>Other vendors</strong></summary>
-
-Support is experimental. No additional model and firmware combination has been confirmed yet.
-
-</details>
-
-## Reporting another device
-
-Attach the report from **Settings → App information → Operation log and device diagnostics** to a [device support issue](https://github.com/NarYuki/Dextop/issues/new?template=device_support.yml). Include the model, codename, Android version, vendor UI version, firmware build, and feature-by-feature results.
-
-Model-specific changes must be isolated by manufacturer, model, codename, fingerprint prefix, and SDK range. See [Adding device support](https://github.com/NarYuki/Dextop/blob/main/docs/ADDING_DEVICE_SUPPORT.en.md) before opening a pull request.
-
-<!-- DEXTOP-REPORT-CONSOLE:BEGIN -->
-
-## Community-verified device reports
-
-<details>
-<summary><strong>Google</strong> — 1 verified configuration</summary>
-
+<!-- DEXTOP-REPORT-CONSOLE:GOOGLE:BEGIN -->
 <details>
 <summary><strong>Pixel 9a</strong> / tegu / 15641320 — 🟡 Partial</summary>
+
+> **Report source:** This compatibility status is based on a device report submitted by a community member and reviewed before publication.
 
 ## Device and software
 
 | Item | Reported value |
 | --- | --- |
 | Manufacturer | Google |
-| Brand | google |
+| Brand | Google |
 | Marketing name | Not available |
 | Model | `Pixel 9a` |
 | Device codename | `tegu` |
@@ -117,17 +154,20 @@ Model-specific changes must be isolated by manufacturer, model, codename, finger
 | Performance overlay | ⬜ Not tested |
 | Session shutdown and Android state restoration | ✅ Working |
 
-[Open this report as a standalone page](Reported-Device-google-pixel-9a-15641320)
+
+</details>
+<!-- DEXTOP-REPORT-CONSOLE:GOOGLE:END -->
 
 </details>
 
-</details>
-
+<!-- DEXTOP-REPORT-CONSOLE:OTHER:BEGIN -->
 <details>
-<summary><strong>HONOR</strong> — 1 verified configuration</summary>
+<summary><strong>HONOR</strong></summary>
 
 <details>
 <summary><strong>HONOR Magic 8 Pro — BKQ-AN10</strong> / HNBKQ / 10DLDLD170SP5C00E167 — 🧪 Experimental</summary>
+
+> **Report source:** This compatibility status is based on a device report submitted by a community member and reviewed before publication.
 
 ## Device and software
 
@@ -175,68 +215,22 @@ Model-specific changes must be isolated by manufacturer, model, codename, finger
 | Performance overlay | ⬜ Not tested |
 | Session shutdown and Android state restoration | ✅ Working |
 
-[Open this report as a standalone page](Reported-Device-honor-bkq-an10-10dldld170sp5c00e167)
 
 </details>
 
 </details>
+<!-- DEXTOP-REPORT-CONSOLE:OTHER:END -->
 
 <details>
-<summary><strong>samsung</strong> — 1 verified configuration</summary>
+<summary><strong>Other vendors</strong></summary>
 
-<details>
-<summary><strong>Galaxy Z Fold7 — SM-F966Q</strong> / q7q / F966QOPU1BZF1 — ✅ Confirmed working</summary>
-
-## Device and software
-
-| Item | Reported value |
-| --- | --- |
-| Manufacturer | samsung |
-| Brand | samsung |
-| Marketing name | Galaxy Z Fold7 |
-| Model | `SM-F966Q` |
-| Device codename | `q7q` |
-| Product | `q7qjpnw` |
-| Android | Android 16 (API 36) |
-| Firmware / incremental build | `F966QOPU1BZF1` |
-| Build ID | `BP4A.251205.006` |
-| Build fingerprint | `samsung/q7qjpnw/q7q:16/BP4A.251205.006/F966QOPU1BZF1_SJP1BZF1:user/release-keys` |
-| Security patch | `2026-06-05` |
-| Display build | `BP4A.251205.006.F966QOPU1BZF1` |
-| Dextop version | `1.1.1+6` |
-| Last verified | 2026-08-13 |
-| Overall status | ✅ Confirmed working |
-
-## Feature verification
-
-| Feature | Result |
-| --- | --- |
-| Overall status | ✅ Working |
-| App startup and device detection | ✅ Working |
-| Dextop session startup | ✅ Working |
-| VirtualDisplay mirroring | ✅ Working |
-| WindowManager mirroring | ✅ Working |
-| SurfaceControl mirroring | ✅ Working |
-| Landscape mode | ✅ Working |
-| Portrait mode | ✅ Working |
-| Secure display | ✅ Working |
-| App launcher and freeform windows | ⬜ Not tested |
-| Workspace save and restore | ⬜ Not tested |
-| Cursor and touchpad input | ✅ Working |
-| Direct touch input | ✅ Working |
-| Multi-touch scrolling and pinch-to-zoom | ⬜ Not tested |
-| Three-finger overlay gesture | ✅ Working |
-| Physical mouse | ⬜ Not tested |
-| Physical keyboard | ⬜ Not tested |
-| Physical mouse and keyboard display routing | ⬜ Not tested |
-| Automatic foldable-device resolution | ✅ Working |
-| Performance overlay | ✅ Working |
-| Session shutdown and Android state restoration | ✅ Working |
-
-[Open this report as a standalone page](Reported-Device-samsung-sm-f966q-f966qopu1bzf1)
+Support is experimental. No additional model and firmware combination has been confirmed yet.
 
 </details>
 
-</details>
+## Reporting another device
 
-<!-- DEXTOP-REPORT-CONSOLE:END -->
+Attach the report from **Settings → App information → Operation log and device diagnostics** to a [device support issue](https://github.com/NarYuki/Dextop/issues/new?template=device_support.yml). Include the model, codename, Android version, vendor UI version, firmware build, and feature-by-feature results.
+
+Model-specific changes must be isolated by manufacturer, model, codename, fingerprint prefix, and SDK range. See [Adding device support](https://github.com/NarYuki/Dextop/blob/main/docs/ADDING_DEVICE_SUPPORT.en.md) before opening a pull request.
+
