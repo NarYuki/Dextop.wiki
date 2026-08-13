@@ -10,6 +10,7 @@ Dextop creates a controllable virtual desktop display on Android using Shizuku a
 - [Input and gestures](Input-and-Gestures)
 - [Diagnostics and recovery](Diagnostics-and-Recovery)
 - [Compatibility](Compatibility)
+- [Device compatibility](Device-Compatibility)
 
 ## Contributor documentation
 
