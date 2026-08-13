@@ -15,3 +15,7 @@ Experimental. Dextop has profiles for major OEM families, but a vendor profile d
 At runtime Dextop probes APIs and tries ordered mirror and windowing strategies. A model-specific workaround must be isolated by manufacturer, model, codename, fingerprint prefix, and SDK range.
 
 See [Adding device support](https://github.com/NarYuki/Dextop/blob/main/docs/ADDING_DEVICE_SUPPORT.en.md) for implementation and validation requirements.
+
+## Reporting another device
+
+Use **Settings → Device report** to prepare a structured compatibility report by email. See [Device reports](Device-Reports) for the complete procedure and collected fields. You may additionally attach **Settings → App information → Operation log and device diagnostics** to a [device support issue](https://github.com/NarYuki/Dextop/issues/new?template=device_support.yml) when detailed troubleshooting logs are needed.
