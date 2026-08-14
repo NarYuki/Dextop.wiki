@@ -1,5 +1,7 @@
 # Device Compatibility
 
+Samsung DeX is fully supported only on devices running One UI 8 or later. Devices on earlier One UI releases are likely to be incompatible. OPPO ColorOS can display the desktop, but support remains incomplete and the taskbar may not appear.
+
 Compatibility is recorded per model **and firmware build**. A successful result on one device does not imply support for every model from the same vendor or for future OS updates.
 
 | Status | Meaning |
@@ -12,7 +14,7 @@ Compatibility is recorded per model **and firmware build**. A successful result 
 <details>
 <summary><strong>Samsung</strong></summary>
 
-Samsung DeX is mostly supported and is currently the most complete environment. Dextop avoids generic freeform changes that could conflict with Samsung's platform-managed desktop implementation.
+Samsung DeX is fully supported on devices running One UI 8 or later and is currently the most complete environment. Devices running earlier One UI releases are likely to be incompatible. Dextop avoids generic freeform changes that could conflict with Samsung's platform-managed desktop implementation.
 
 <details>
 <summary><strong>Galaxy S26 — SM-S942Z / Android 16 / One UI 8.5 — ✅ Confirmed working</strong></summary>
@@ -444,7 +446,9 @@ Pixel support is limited and incomplete. No exact Pixel model and firmware combi
 </details>
 
 <details>
-<summary><strong>oppo</strong></summary>
+<summary><strong>OPPO</strong></summary>
+
+> ColorOS can display the desktop, but support is incomplete and the taskbar may not appear.
 
 <br>
 
@@ -641,4 +645,3 @@ Support is experimental. No additional model and firmware combination has been c
 Attach the report from **Settings → App information → Operation log and device diagnostics** to a [device support issue](https://github.com/NarYuki/Dextop/issues/new?template=device_support.yml). Include the model, codename, Android version, vendor UI version, firmware build, and feature-by-feature results.
 
 Model-specific changes must be isolated by manufacturer, model, codename, fingerprint prefix, and SDK range. See [Adding device support](https://github.com/NarYuki/Dextop/blob/main/docs/ADDING_DEVICE_SUPPORT.en.md) before opening a pull request.
-

@@ -2,11 +2,15 @@
 
 ## Samsung DeX
 
-Mostly supported and currently the most complete environment. Dextop treats DeX as platform-managed and avoids applying generic freeform settings that could conflict with Samsung's desktop implementation.
+Fully supported on devices running One UI 8 or later and currently the most complete environment. Devices running earlier One UI releases are likely to be incompatible because older DeX implementations may not provide the display and window-management behavior required by Dextop. Dextop treats DeX as platform-managed and avoids applying generic freeform settings that could conflict with Samsung's desktop implementation.
 
 ## Google Pixel
 
 Limited and incomplete. Behavior depends on the Android release, freeform/desktop implementation, and hidden API availability.
+
+## OPPO ColorOS
+
+Limited and incomplete. ColorOS can display the desktop, but platform components such as the taskbar may not appear.
 
 ## Other devices
 
