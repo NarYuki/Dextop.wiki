@@ -2,7 +2,7 @@
 
 ## Requirements
 
-- Android 10 or later
+- Android 10 or later. Most devices require Android 14 or later for a usable desktop environment.
 - [Stellar](https://github.com/roro2239/Stellar/releases) or [Shizuku](https://github.com/RikkaApps/Shizuku/releases)
 - Wireless debugging, ADB, or root to start the selected service
 

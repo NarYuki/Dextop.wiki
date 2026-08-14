@@ -12,9 +12,17 @@ Limited and incomplete. Behavior depends on the Android release, freeform/deskto
 
 Limited and incomplete. ColorOS can display the desktop, but platform components such as the taskbar may not appear.
 
+## Xiaomi MIUI and HyperOS
+
+Not supported. The desktop environment is disabled on Xiaomi devices running MIUI or HyperOS.
+
 ## Other devices
 
 Experimental. Dextop has profiles for major OEM families, but a vendor profile does not guarantee that every model or firmware implements the required services.
+
+## Android version
+
+Android 10 or later is the minimum requirement. Most devices require Android 14 or later for a usable desktop environment.
 
 At runtime Dextop probes APIs and tries ordered mirror and windowing strategies. A model-specific workaround must be isolated by manufacturer, model, codename, fingerprint prefix, and SDK range.
 
