@@ -24,6 +24,8 @@ Android Auto decides whether a sideloaded parked app appears in its launcher. In
 
 Dextop creates the Auto desktop at the size supplied by the head unit. Starting an Auto session does not start a second phone-side Dextop session.
 
+Stable releases provide both APKs together under [GitHub Releases](https://github.com/NarYuki/Dextop/releases). Development builds can be downloaded from [GitHub Actions](https://github.com/NarYuki/Dextop/actions), but Nightly artifacts are beta builds and the Dextop and companion packages must still be a matching pair.
+
 ## Display modes
 
 Open **Dextop → Settings → Auto** on the phone to choose the Auto display behavior.
