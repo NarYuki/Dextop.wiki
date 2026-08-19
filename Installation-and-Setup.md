@@ -33,7 +33,7 @@ The Home screen displays **Dextop is ready** only when the selected provider, it
 ## Stable and Nightly builds
 
 - **Stable:** download the latest signed APK from [GitHub Releases](https://github.com/NarYuki/Dextop/releases/latest).
-- **Nightly / beta:** open [GitHub Actions](https://github.com/NarYuki/Dextop/actions), select the newest successful **Debug APK** workflow run, and download its APK artifact.
+- **Nightly / beta:** open [GitHub Actions](https://github.com/NarYuki/Dextop/actions), select the newest successful **Debug APK** workflow run, and download its Nightly artifact. It contains matching Dextop and Dextop Car Companion debug APKs from that run.
 
 Nightly builds contain the latest committed changes before the next stable release. They may also include unfinished behavior, temporary diagnostics, or regressions, so use the stable release when reliability is more important than early access.
 
